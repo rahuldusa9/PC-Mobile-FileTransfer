@@ -1,0 +1,18 @@
+# Eclipse / Java
+/bin/
+/.buildpath
+/.project
+/.settings/
+/*.class
+*.log
+*.war
+*.iml
+
+# Tomcat / Deployment
+/.metadata/
+/tmp/
+/target/
+/out/
+
+# Others
+.DS_Store
